@@ -6,6 +6,7 @@
 ```bash
 git clone https://github.com/GigaBlyate/server-bot.git
 cd server-bot
+```
 
 ## 2. Настроить виртуальное окружение
 ```bash
