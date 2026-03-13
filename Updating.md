@@ -83,7 +83,7 @@ pip install -r requirements.txt --upgrade
 sudo systemctl restart server-bot
 ```
 
-##❓ Частые вопросы
+## ❓ Частые вопросы
 * Q: Нужно ли обновлять конфиг?
 * A: Нет, config.py не меняется при обновлении
 
