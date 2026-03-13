@@ -22,6 +22,24 @@ cp config.example.py config.py
 nano config.py
 # Вставьте TOKEN и ADMIN_CHAT_ID
 ```
+### 🤖 Как получить TOKEN
+Откройте Telegram
+
+Найдите [@BotFather](https://t.me/botfather)
+
+Отправьте команду /newbot
+
+Введите имя бота (например, My Server Bot)
+
+Введите username (должен заканчиваться на bot, например my_server_bot)
+
+Скопируйте полученный токен
+
+Пример токена: 7234567890:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw
+
+👤 Как узнать свой Telegram ID
+Напишите [@userinfobot](https://t.me/userinfobot) — он сразу покажет ваш ID
+
 
 ## 4. Установить ping (для Ubuntu/Debian)
 ```bash
