@@ -40,6 +40,15 @@ nano config.py
 👤 Как узнать свой Telegram ID
 Напишите [@userinfobot](https://t.me/userinfobot) — он сразу покажет ваш ID
 
+##🔒 Безопасность
+После настройки защитите файл конфигурации:
+```bash
+# Только владелец может читать
+chmod 600 ~/server-bot/config.py
+
+# Убедитесь, что config.py в .gitignore
+echo "config.py" >> ~/server-bot/.gitignore
+###
 
 ## 4. Установить ping (для Ubuntu/Debian)
 ```bash
