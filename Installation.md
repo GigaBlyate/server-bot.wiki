@@ -8,7 +8,7 @@ git clone https://github.com/GigaBlyate/server-bot.git
 cd server-bot
 ```
 
-## 2. Настроить виртуальное окружение
+## 2. Настроить виртуальное окружение и установить зависимости
 ```bash
 python3 -m venv venv
 source venv/bin/activate
