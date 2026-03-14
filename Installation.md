@@ -70,6 +70,7 @@ sudo nano /etc/systemd/system/server-bot.service
 Description=Server Bot
 After=network.target
 
+#Заменить ВСЕ USERNAME!!!!
 [Service]
 User=username
 WorkingDirectory=/home/username/server-bot
