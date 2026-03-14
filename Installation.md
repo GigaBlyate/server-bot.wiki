@@ -58,7 +58,7 @@ sudo apt install iputils-ping -y
 python bot.py
 ```
 
-# 🔧 Запуск через systemd (для 24/7)
+# 🔧 Запуск через systemd (для работы бота 24/7 и автозапуска после перезагрузки сервера)
 ## Создать сервис
 ```bash
 sudo nano /etc/systemd/system/server-bot.service
