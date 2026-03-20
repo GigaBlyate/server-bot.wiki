@@ -32,9 +32,25 @@ cd ~/server-bot
 cp config.py config.py.backup
 ```
 
+Сбрасываем все локальные изменения и удаляем лишние файлы
+```bash
+git reset --hard HEAD
+git clean -fd
+```
+
 Скачать новые файлы
 ```bash
 git pull origin main
+```
+
+Восстанавливаем config.py
+```bash
+cp config.py.backup config.py
+```
+
+Активируем виртуальное окружение
+```bash
+source venv/bin/activate
 ```
 
 Обновить зависимости
@@ -54,6 +70,7 @@ sudo systemctl restart server-bot
 ```bash
 sudo systemctl status server-bot
 sudo journalctl -u server-bot -n 20 | grep "Версия"
+grep -n "relativedelta" bot.py
 ```
 
 ### Ручное обновление (без git)
