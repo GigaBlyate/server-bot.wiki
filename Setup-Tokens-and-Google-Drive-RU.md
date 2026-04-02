@@ -350,6 +350,11 @@ print("Done: token.pickle created")
 python3 generate_gdrive_token.py
 ```
 
+На Windows 11:
+```bash
+py -3 .\generate_gdrive_token.py
+```
+
 ### Что произойдёт
 1. Откроется браузер
 2. Google попросит войти в аккаунт
