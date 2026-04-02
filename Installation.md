@@ -5,10 +5,6 @@
 - Ubuntu 22.04 / 24.04
 - Debian 12 / 13
 
-Установка:
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/GigaBlyate/server-bot/main/install.sh)
-
 ## Быстрая установка за 3 минуты
 
 Копируем и вставляем эту ссылку на сервере и следуем инструкции:
