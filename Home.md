@@ -1,35 +1,45 @@
-# Добро пожаловать в Wiki Server Management Bot
+<p align="center">
+  <img src="https://img.shields.io/badge/G--PANEL%20BOT-GitHub%20Wiki-111827?style=for-the-badge" alt="G-PANEL BOT Wiki">
+</p>
 
-![Bot Logo](https://via.placeholder.com/150x150?text=Bot+Logo)
+<h1 align="center">📚 G-PANEL BOT Wiki</h1>
 
-**Server Management Bot** — это мощный Telegram бот для управления сервером.
-## 🌟 Возможности
+<p align="center">
+  Telegram bot for Linux server management, monitoring, backups and VPS housekeeping.
+</p>
 
-| Категория | Функции |
-|-----------|---------|
-| **Мониторинг сервера** | CPU, RAM, диски, сеть, uptime, нагрузка, прогресс-бары, цветовая индикация |
-| **Управление VPS** | Отслеживание сроков аренды, напоминания об оплате, продление |
-| **Диагностика** | Ping с цветовой индикацией, системная диагностика, перезагрузка |
-| **Безопасность** | Генератор паролей, мониторинг CPU/RAM, Fail2ban интеграция с гео-данными |
-| **Обновления** | Автопроверка версий бота, обновления Linux |
-| **Файловая система** | Мониторинг директорий, отслеживание больших файлов |
-| **Docker** | Мониторинг контейнеров (CPU/RAM), статус, uptime |
-| **Настройки** | Настраиваемые пороги, компактный режим, ежедневные отчеты |
+<p align="center">
+  <a href="Home-RU"><img alt="Русский" src="https://img.shields.io/badge/RUS-README-2563EB?style=for-the-badge"></a>
+  <a href="Home-EN"><img alt="English" src="https://img.shields.io/badge/ENG-README-16A34A?style=for-the-badge"></a>
+</p>
 
-## 📋 Содержание Wiki
+---
 
-| Раздел | Описание |
-|--------|----------|
-| **[Установка](Installation)** | Полная инструкция по установке с нуля |
-| **[Настройка](Configuration)** | Конфигурация бота и параметры |
-| **[Команды](Commands)** | Все доступные команды и их использование |
-| **[VPS менеджер](VPS-Management)** | Управление арендой VPS серверов |
-| **[Мониторинг процессов](Process-Monitoring)** | Отслеживание высокой нагрузки CPU |
-| **[Обновление](Updating)** | Как обновлять бота до новых версий |
-| **[FAQ](FAQ)** | Часто задаваемые вопросы |
+## Choose your language / Выберите язык
 
-## 🔗 Полезные ссылки
+### 🇷🇺 Русский
+- [**Home (RU)**](Home-RU) — что умеет бот, меню, команды, консоль, структура работы
+- [**Токены Telegram и Google Drive (RU)**](Setup-Tokens-and-Google-Drive-RU) — подробная инструкция по `BOT_TOKEN`, `ADMIN_ID`, `oauth-credentials.json`, `token.pickle` и `google_drive_folder_id`
 
-- [Репозиторий на GitHub](https://github.com/GigaBlyate/server-bot)
-- [Скачать последний релиз](https://github.com/GigaBlyate/server-bot/releases)
-- [Сообщить об ошибке](https://github.com/GigaBlyate/server-bot/issues)
+### 🇬🇧 English
+- [**Home (EN)**](Home-EN) — what the bot does, menus, commands, console, workflow overview
+- [**Telegram Tokens & Google Drive (EN)**](Setup-Tokens-and-Google-Drive-EN) — detailed guide for `BOT_TOKEN`, `ADMIN_ID`, `oauth-credentials.json`, `token.pickle`, and `google_drive_folder_id`
+
+---
+
+## Quick navigation
+
+- [Bot overview](Home-EN#overview)
+- [Главные возможности](Home-RU#main-features)
+- [Telegram commands](Home-EN#telegram-commands)
+- [Команды в консоли](Home-RU#console-commands)
+- [Google Drive setup](Setup-Tokens-and-Google-Drive-EN#google-drive)
+- [Настройка токенов](Setup-Tokens-and-Google-Drive-RU#telegram-bot-token)
+
+---
+
+## Notes
+
+- Wiki pages below describe the current **3.1.14** feature set.
+- The current installer and update flow are oriented to **Debian / Ubuntu + systemd + apt**.
+- Operational details, troubleshooting and future expansions can be moved to separate Wiki pages later.
